@@ -142,7 +142,7 @@ FOAM-COFFEE/
 │   ├── components/          Reusable UI components
 │   ├── data/                Dummy data files (one per kind of content)
 │   ├── pages/               One component per route
-│   ├── utils/               aux helpers: formatPrice and form validators
+│   ├── utils/               Helper functions: formatPrice and form validators
 │   ├── App.jsx              Layout and route definitions
 │   └── main.jsx             App entry point, router and Bootswatch theme
 ├── index.html
